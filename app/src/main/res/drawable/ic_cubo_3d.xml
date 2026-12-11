@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ic_cubo_3d.xml - Icono de "ver ficha" (cubo isometrico). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,2.5L20.5,7.25L20.5,16.75L12,21.5L3.5,16.75L3.5,7.25Z M3.5,7.25L12,12L20.5,7.25 M12,12L12,21.5"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineJoin="round" />
+</vector>

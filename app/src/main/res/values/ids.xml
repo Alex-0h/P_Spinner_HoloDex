@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ids.xml - Identificadores usados como clave de setTag() en EfectosTexto. -->
+<resources>
+    <item name="etiqueta_animador_texto" type="id" />
+</resources>

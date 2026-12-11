@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app en el lanzador -->
+    <string name="app_name">HoloDex</string>
+
+    <!-- 1. Barra superior -->
+    <string name="titulo_pokedex">HOLO-DEX</string>
+    <string name="subtitulo_cargando">ENLAZANDO CON WIKIDEX...</string>
+    <plurals name="subtitulo_total">
+        <item quantity="one">%d REGISTRO // POKÉDEX NACIONAL</item>
+        <item quantity="other">%d REGISTROS // POKÉDEX NACIONAL</item>
+    </plurals>
+    <string name="accion_recargar">Recargar lista</string>
+    <string name="accion_material_you">Color dinámico (Material You)</string>
+
+    <!-- Escenario 3D (hero) -->
+    <string name="hero_etiqueta">SISTEMA DE IDENTIFICACIÓN</string>
+    <string name="hero_sin_seleccion">POKÉDEX NACIONAL</string>
+    <string name="hero_numero_vacio">#----</string>
+    <string name="hero_pista">Arrastra para girar - toca para un escaneo al azar</string>
+    <string name="descripcion_orbe">Poké Ball holográfica en 3D</string>
+
+    <!-- 2. Buscador -->
+    <string name="seccion_buscador">01 // Buscador</string>
+    <string name="hint_busqueda">Nombre o número</string>
+    <string name="ayuda_busqueda">Nombre completo, una parte o el número</string>
+    <string name="accion_buscar">Buscar</string>
+    <string name="error_busqueda_vacia">Escribe un nombre o parte de él</string>
+    <string name="error_sin_coincidencias">Ningún Pokémon coincide con \"%1$s\"</string>
+    <string name="ayuda_coincidencia">Coincidencia %1$d de %2$d | pulsa Buscar para la siguiente</string>
+
+    <!-- 3. Spinner -->
+    <string name="seccion_spinner">02 // Pokédex Nacional</string>
+    <string name="descripcion_spinner">Elige un Pokémon para proyectar su ficha de WikiDex</string>
+    <string name="spinner_marcador">Selecciona un Pokémon</string>
+    <string name="accion_ver_ficha">Proyectar ficha</string>
+    <string name="seleccion_vacia_titulo">SIN OBJETIVO</string>
+    <string name="seleccion_vacia_detalle">Elige un registro en el Spinner</string>
+    <string name="descripcion_miniatura">Miniatura del Pokémon elegido</string>
+
+    <!-- 4. Estado de la carga -->
+    <string name="seccion_estado">03 // Enlace WikiDex</string>
+    <string name="estado_cargando">&gt; Descargando la lista de Pokémon desde WikiDex...</string>
+    <string name="estado_listo">&gt; Enlace estable: %1$d Pokémon. Elige uno o búscalo por nombre.</string>
+    <string name="error_sin_conexion">&gt; Sin conexión a Internet. Revisa la red y pulsa Reintentar.</string>
+    <string name="error_carga">&gt; No se pudo descargar la lista: %1$s</string>
+    <string name="accion_reintentar">Reintentar</string>
+    <string name="estado_en_linea">EN LÍNEA</string>
+    <string name="estado_sincronizando">SYNC</string>
+    <string name="estado_fuera_linea">OFFLINE</string>
+
+    <!-- 5. Telemetria -->
+    <string name="seccion_telemetria">04 // Telemetría</string>
+    <string name="stat_total">Registros</string>
+    <string name="stat_tipos">Tipos</string>
+    <string name="stat_doble_tipo">Doble tipo</string>
+    <string name="stat_generaciones">Generaciones</string>
+    <string name="stat_vacio">--</string>
+
+    <!-- 6. Pie -->
+    <string name="creditos_wikidex">Datos e imágenes: WikiDex (wikidex.net) | textos bajo licencia CC BY-SA 3.0</string>
+
+    <!-- Ficha flotante -->
+    <string name="descripcion_imagen">Imagen del Pokémon en WikiDex</string>
+    <string name="ficha_cargando">Consultando WikiDex...</string>
+    <string name="ficha_escaneando">ESCANEANDO</string>
+    <string name="ficha_sin_imagen">SIN IMAGEN</string>
+    <string name="ficha_registro">Registro WikiDex</string>
+    <string name="ficha_sin_descripcion">WikiDex no tiene una introducción para este artículo.</string>
+    <string name="ficha_error">No se pudo obtener la ficha: %1$s</string>
+    <string name="ficha_como_cerrar">Toca fuera para cerrar</string>
+    <string name="accion_abrir_wikidex">WikiDex</string>
+    <string name="error_sin_navegador">No hay un navegador instalado para abrir el artículo</string>
+    <string name="formato_generacion">GEN %1$s</string>
+    <string name="formato_generacion_region">GEN %1$s | %2$s</string>
+    <string name="sin_tipo">Desconocido</string>
+</resources>

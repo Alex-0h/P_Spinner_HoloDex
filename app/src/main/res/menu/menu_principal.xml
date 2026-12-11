@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  menu_principal.xml - Acciones de la barra superior (MaterialToolbar, app:menu).
+  accion_material_you es "checkable": activa o desactiva el color dinamico
+  (Material You) y recrea la Activity para aplicar la nueva paleta.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/accion_recargar"
+        android:icon="@drawable/ic_refresh"
+        android:title="@string/accion_recargar"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/accion_material_you"
+        android:checkable="true"
+        android:icon="@drawable/ic_paleta"
+        android:title="@string/accion_material_you"
+        app:showAsAction="never" />
+</menu>

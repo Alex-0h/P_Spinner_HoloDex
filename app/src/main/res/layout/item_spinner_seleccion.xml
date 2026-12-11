@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  item_spinner_seleccion.xml - Elemento elegido, visible con el Spinner cerrado.
+  El adaptador arma el texto con spans: numero en monoespaciada y color
+  primario, nombre en semibold. paddingEnd deja sitio al chevron del fondo.
+-->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/textoSeleccion"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingStart="20dp"
+    android:paddingEnd="48dp"
+    android:textAppearance="@style/TextAppearance.HoloDex.Cuerpo"
+    android:textColor="?attr/colorOnSurface"
+    android:textSize="17sp" />

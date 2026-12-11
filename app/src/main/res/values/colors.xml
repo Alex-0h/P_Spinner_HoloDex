@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  colors.xml - Paleta base "HOLO-DEX" (modo Neon).
+  Estos valores alimentan los roles de Material 3 en themes.xml. Cuando el
+  usuario activa Material You desde el menu, DynamicColors reemplaza los roles
+  por los del fondo de pantalla y toda la interfaz (incluidas las vistas 3D,
+  que leen los roles mediante res/color/holo_*.xml) cambia de paleta.
+-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Espacio profundo (fondos) -->
+    <color name="espacio_0">#FF04050D</color>
+    <color name="espacio_1">#FF080C1E</color>
+    <color name="espacio_2">#FF0E1430</color>
+    <color name="espacio_3">#FF131A3B</color>
+    <color name="espacio_4">#FF1A2248</color>
+
+    <!-- Neones -->
+    <color name="neon_cian">#FF22E6FF</color>
+    <color name="neon_cian_profundo">#FF004F58</color>
+    <color name="neon_cian_claro">#FFA8F4FF</color>
+    <color name="neon_indigo">#FF8C9BFF</color>
+    <color name="neon_indigo_profundo">#FF1E2A6E</color>
+    <color name="neon_magenta">#FFFF3DCB</color>
+    <color name="neon_magenta_profundo">#FF6B0F55</color>
+    <color name="neon_rojo">#FFFF5C7A</color>
+    <color name="neon_rojo_profundo">#FF6E0F24</color>
+
+    <!-- Texto y contornos -->
+    <color name="texto_brillante">#FFE6ECFF</color>
+    <color name="texto_tenue">#FF9AA6D1</color>
+    <color name="contorno">#FF3A4877</color>
+    <color name="contorno_suave">#FF222B4D</color>
+
+    <!-- Icono del lanzador -->
+    <color name="icono_fondo">#FF070B1C</color>
+</resources>

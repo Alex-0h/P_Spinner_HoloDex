@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  popup_pokemon.xml - Contenido de la ficha flotante (PopupWindow) del Pokemon.
+
+  MainActivity lo infla y lo coloca dentro de un PopupWindow con fondo
+  transparente. El FrameLayout exterior deja un margen (halo) para que el giro
+  3D de entrada y el resplandor de la tarjeta no se recorten. La ficha es una
+  TarjetaHolografica (MaterialCardView) y un toque fuera de ella la cierra.
+  Sus secciones continuan la numeracion de activity_main.xml: 7, 8 y 9.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:padding="@dimen/halo_ficha">
+
+    <mx.edu.tesoem.g7s12.p_spinner.TarjetaHolografica
+        android:id="@+id/fichaTarjeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/fondo_vidrio_denso"
+        app:strokeColor="@color/borde_spinner">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingTop="22dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="16dp">
+
+            <!-- =========================================================
+                 7. CABECERA DE LA FICHA
+                 ========================================================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/textoNumero"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:letterSpacing="0.15"
+                    android:textAppearance="@style/TextAppearance.HoloDex.Mono"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/textoGeneracion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_etiqueta_hud"
+                    android:paddingStart="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="3dp"
+                    android:textAppearance="@style/TextAppearance.HoloDex.Ayuda"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textoNombre"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.HoloDex.Display"
+                android:textColor="?attr/colorOnSurface"
+                app:autoSizeMaxTextSize="30sp"
+                app:autoSizeMinTextSize="16sp"
+                app:autoSizeTextType="uniform" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/grupoTipos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:chipSpacingHorizontal="8dp" />
+
+            <!-- Escenario holografico: proyector + imagen flotante -->
+            <FrameLayout
+                android:id="@+id/escenarioFicha"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/alto_proyector"
+                android:layout_marginTop="4dp"
+                android:clipChildren="false">
+
+                <mx.edu.tesoem.g7s12.p_spinner.ProyectorHolograficoView
+                    android:id="@+id/proyector"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <ImageView
+                    android:id="@+id/imagenPokemon"
+                    android:layout_width="@dimen/tamano_imagen_ficha"
+                    android:layout_height="@dimen/tamano_imagen_ficha"
+                    android:layout_gravity="center_horizontal|top"
+                    android:layout_marginTop="12dp"
+                    android:contentDescription="@string/descripcion_imagen"
+                    android:padding="44dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_image" />
+
+                <TextView
+                    android:id="@+id/textoEscaneo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:letterSpacing="0.35"
+                    android:text="@string/ficha_escaneando"
+                    android:textAppearance="@style/TextAppearance.HoloDex.Ayuda"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="11sp" />
+            </FrameLayout>
+
+            <!-- =========================================================
+                 8. DESCRIPCION DE WIKIDEX
+                 ========================================================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ficha_registro"
+                    android:textAppearance="@style/TextAppearance.HoloDex.Seccion"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/linea_hud" />
+            </LinearLayout>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progresoDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:indeterminate="true" />
+
+            <TextView
+                android:id="@+id/textoDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:ellipsize="end"
+                android:lineSpacingMultiplier="1.15"
+                android:maxLines="7"
+                android:text="@string/ficha_cargando"
+                android:textAppearance="@style/TextAppearance.HoloDex.Cuerpo"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="14sp" />
+
+            <!-- =========================================================
+                 9. ACCIONES DE LA FICHA
+                 ========================================================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/ficha_como_cerrar"
+                    android:textAppearance="@style/TextAppearance.HoloDex.Ayuda"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <Button
+                    android:id="@+id/botonAbrirWikidex"
+                    style="@style/Widget.HoloDex.Boton.Contorno"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:enabled="false"
+                    android:text="@string/accion_abrir_wikidex"
+                    app:icon="@drawable/ic_open_in_new"
+                    app:iconGravity="end" />
+            </LinearLayout>
+        </LinearLayout>
+    </mx.edu.tesoem.g7s12.p_spinner.TarjetaHolografica>
+</FrameLayout>

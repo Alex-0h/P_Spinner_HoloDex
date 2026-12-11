@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  themes.xml - Tema HOLO-DEX.
+  Hereda de Theme.Material3.Dark.NoActionBar: la Pokedex holografica siempre es
+  oscura (los neones necesitan un fondo profundo). Define TODOS los roles de
+  color de Material 3 con la paleta Neon; si el usuario activa Material You,
+  DynamicColors aplica ThemeOverlay.Material3.DynamicColors.Dark encima y
+  reemplaza estos roles por los del fondo de pantalla.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.HoloDex" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primario: cian neon -->
+        <item name="colorPrimary">@color/neon_cian</item>
+        <item name="colorOnPrimary">#FF00363D</item>
+        <item name="colorPrimaryContainer">@color/neon_cian_profundo</item>
+        <item name="colorOnPrimaryContainer">@color/neon_cian_claro</item>
+
+        <!-- Secundario: indigo -->
+        <item name="colorSecondary">@color/neon_indigo</item>
+        <item name="colorOnSecondary">#FF0B1460</item>
+        <item name="colorSecondaryContainer">@color/neon_indigo_profundo</item>
+        <item name="colorOnSecondaryContainer">#FFDDE1FF</item>
+
+        <!-- Terciario: magenta -->
+        <item name="colorTertiary">@color/neon_magenta</item>
+        <item name="colorOnTertiary">#FF4A0039</item>
+        <item name="colorTertiaryContainer">@color/neon_magenta_profundo</item>
+        <item name="colorOnTertiaryContainer">#FFFFD7EE</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/neon_rojo</item>
+        <item name="colorOnError">#FF4D0012</item>
+        <item name="colorErrorContainer">@color/neon_rojo_profundo</item>
+        <item name="colorOnErrorContainer">#FFFFD9DF</item>
+
+        <!-- Superficies -->
+        <item name="android:colorBackground">@color/espacio_0</item>
+        <item name="colorOnBackground">@color/texto_brillante</item>
+        <item name="colorSurface">@color/espacio_1</item>
+        <item name="colorOnSurface">@color/texto_brillante</item>
+        <item name="colorSurfaceVariant">@color/espacio_4</item>
+        <item name="colorOnSurfaceVariant">@color/texto_tenue</item>
+        <item name="colorSurfaceContainerLowest">@color/espacio_0</item>
+        <item name="colorSurfaceContainerLow">@color/espacio_1</item>
+        <item name="colorSurfaceContainer">@color/espacio_2</item>
+        <item name="colorSurfaceContainerHigh">@color/espacio_3</item>
+        <item name="colorSurfaceContainerHighest">@color/espacio_4</item>
+        <item name="colorOutline">@color/contorno</item>
+        <item name="colorOutlineVariant">@color/contorno_suave</item>
+
+        <!-- Ventana -->
+        <item name="android:windowBackground">@color/espacio_0</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Tipografia por defecto -->
+        <item name="android:fontFamily">@font/chakra_regular</item>
+        <item name="fontFamily">@font/chakra_regular</item>
+
+        <!-- Estilos por defecto de los componentes -->
+        <item name="materialCardViewStyle">@style/Widget.HoloDex.Tarjeta</item>
+        <item name="textInputStyle">@style/Widget.HoloDex.CampoTexto</item>
+        <item name="materialButtonStyle">@style/Widget.HoloDex.Boton</item>
+        <item name="linearProgressIndicatorStyle">@style/Widget.HoloDex.Progreso</item>
+        <item name="toolbarStyle">@style/Widget.HoloDex.BarraSuperior</item>
+    </style>
+
+    <style name="Theme.P_spinner" parent="Base.Theme.HoloDex" />
+
+    <!-- ======================= Componentes ======================= -->
+
+    <!-- Tarjeta de vidrio con contorno neon (MaterialCardView) -->
+    <style name="Widget.HoloDex.Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/fondo_vidrio</item>
+        <item name="strokeColor">@color/borde_tarjeta</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="contentPadding">0dp</item>
+        <item name="rippleColor">@color/onda_tarjeta</item>
+    </style>
+
+    <!-- Campo de texto Outlined con esquinas biseladas -->
+    <style name="Widget.HoloDex.CampoTexto" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/borde_campo</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">?attr/colorPrimary</item>
+        <item name="startIconTint">?attr/colorPrimary</item>
+        <item name="shapeAppearanceOverlay">@style/Forma.HoloDex.Bisel</item>
+        <item name="hintTextAppearance">@style/TextAppearance.HoloDex.Etiqueta</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.HoloDex.Ayuda</item>
+        <item name="errorTextAppearance">@style/TextAppearance.HoloDex.Ayuda</item>
+    </style>
+
+    <!-- Boton con esquinas biseladas y letra tecnica -->
+    <style name="Widget.HoloDex.Boton" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Forma.HoloDex.Bisel</item>
+        <item name="android:textAppearance">@style/TextAppearance.HoloDex.Boton</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.HoloDex.Boton.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="shapeAppearance">@style/Forma.HoloDex.Bisel</item>
+        <item name="android:textAppearance">@style/TextAppearance.HoloDex.Boton</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.HoloDex.Boton.Contorno" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="shapeAppearance">@style/Forma.HoloDex.Bisel</item>
+        <item name="android:textAppearance">@style/TextAppearance.HoloDex.Boton</item>
+        <item name="strokeColor">@color/borde_tarjeta_fuerte</item>
+    </style>
+
+    <style name="Widget.HoloDex.Boton.Texto" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAppearance">@style/TextAppearance.HoloDex.Boton</item>
+    </style>
+
+    <style name="Widget.HoloDex.Progreso" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackThickness">4dp</item>
+        <item name="trackCornerRadius">2dp</item>
+        <item name="indicatorColor">?attr/colorPrimary</item>
+        <item name="trackColor">@color/pista_progreso</item>
+    </style>
+
+    <style name="Widget.HoloDex.BarraSuperior" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.HoloDex.TituloBarra</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.HoloDex.SubtituloBarra</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="subtitleTextColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ======================= Formas ======================= -->
+
+    <!-- Bisel tecnico: dos esquinas cortadas y dos casi rectas -->
+    <style name="Forma.HoloDex.Bisel" parent="">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSizeTopLeft">12dp</item>
+        <item name="cornerSizeBottomRight">12dp</item>
+        <item name="cornerSizeTopRight">3dp</item>
+        <item name="cornerSizeBottomLeft">3dp</item>
+    </style>
+
+    <!-- ======================= Tipografia ======================= -->
+
+    <style name="TextAppearance.HoloDex.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">@font/orbitron_black</item>
+        <item name="fontFamily">@font/orbitron_black</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Titular" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="fontFamily">@font/orbitron_bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Seccion" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="fontFamily">@font/orbitron_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.22</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.TituloBarra" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/orbitron_black</item>
+        <item name="fontFamily">@font/orbitron_black</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.SubtituloBarra" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/share_tech_mono</item>
+        <item name="fontFamily">@font/share_tech_mono</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Cuerpo" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/chakra_regular</item>
+        <item name="fontFamily">@font/chakra_regular</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.CuerpoFuerte" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/chakra_semibold</item>
+        <item name="fontFamily">@font/chakra_semibold</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Mono" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/share_tech_mono</item>
+        <item name="fontFamily">@font/share_tech_mono</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Etiqueta" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/chakra_semibold</item>
+        <item name="fontFamily">@font/chakra_semibold</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Ayuda" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/share_tech_mono</item>
+        <item name="fontFamily">@font/share_tech_mono</item>
+    </style>
+
+    <style name="TextAppearance.HoloDex.Boton" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="fontFamily">@font/orbitron_bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Animacion de ventana de la ficha flotante (la entrada 3D la hace el codigo) -->
+    <style name="Animacion.HoloDex.Ficha" parent="">
+        <item name="android:windowEnterAnimation">@anim/ficha_entrar</item>
+        <item name="android:windowExitAnimation">@anim/ficha_salir</item>
+    </style>
+</resources>
